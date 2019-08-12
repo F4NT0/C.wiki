@@ -5,4 +5,4 @@
 
 Página|Informação
 |---|---|
-[Como criar um programa novo](novoprograma.md)| Como criar um arquivo para escrever programas
+[Como criar um programa novo](novoprograma)| Como criar um arquivo para escrever programas
