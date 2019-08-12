@@ -1,4 +1,4 @@
-[Página Inicial](Home.md)
+[Página Inicial](Home)
 |---|
 
 # Configuração e uso do Code::Blocks

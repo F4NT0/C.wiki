@@ -1,4 +1,4 @@
-[Menu Principal](code-blocks/home.md)|
+[Menu Principal](code-blocks/home)|
 |---|
 
 
