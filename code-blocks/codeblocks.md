@@ -5,7 +5,7 @@
 * Esta é a imagem do Programa quando iniciado:
 ---
 
-<img src="../images/codeblocks/cp1.png">
+<img src="images/codeblocks/cp1.png">
 
 ---
 
