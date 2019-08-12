@@ -1,3 +1,6 @@
-### PÁGINA INICIAL DE INFORMAÇÕES EXTRAS ÚTEIS NO DESENVOLVIMENTO NA LINGUAGEM C
+## Configuração e Produção de Programas em C
 
-* Esta wiki é somente para poder configurar programas e informações sobre a Linguagem C
+|[Configurando Code::Blocks](code-blocks/paginainicialcodeblocks)|
+|---|
+
+* Esta **WIKI** foi criada no Intuito de ensinar e lembrar como configurar os programas para programar em C
