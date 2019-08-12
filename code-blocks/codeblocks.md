@@ -15,7 +15,7 @@
 
 ---
 
-<img src="../images/codeblocks/cp2.png">
+<img src="images/codeblocks/cp2.png">
 
 ---
 
@@ -23,7 +23,7 @@
 
 ---
 
-<img src="../images/codeblocks/cp3.png">
+<img src="images/codeblocks/cp3.png">
 
 ---
 
@@ -31,7 +31,7 @@
 
 ---
 
-<img src="../images/codeblocks/cp4.png">
+<img src="images/codeblocks/cp4.png">
 
 ---
 
@@ -41,6 +41,6 @@
 
 ---
 
-<img src="../images/codeblocks/cp5.png">
+<img src="images/codeblocks/cp5.png">
 
 ---
