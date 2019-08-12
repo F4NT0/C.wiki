@@ -47,6 +47,8 @@
 
 * Definimos Por último qual será o Compilador do C que iremos utilizar para testar o programa
 
+* Após confirmar, clicamos em **Finish**
+
 ---
 
 <img src="images/codeblocks/cp6.png">
