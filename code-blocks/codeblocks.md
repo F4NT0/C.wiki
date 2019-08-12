@@ -44,3 +44,11 @@
 <img src="images/codeblocks/cp5.png">
 
 ---
+
+* Definimos Por último qual será o Compilador do C que iremos utilizar para testar o programa
+
+---
+
+<img src="images/codeblocks/cp6.png">
+
+---
